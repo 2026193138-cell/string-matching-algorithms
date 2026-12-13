@@ -1,0 +1,8 @@
+test_counts (test_algorithms.AlgorithmTests.test_counts) ... ok
+test_examples (test_algorithms.AlgorithmTests.test_examples) ... ok
+test_random_against_python_oracle (test_algorithms.AlgorithmTests.test_random_against_python_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.028s
+
+OK

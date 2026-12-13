@@ -1,0 +1,4 @@
+case,n,m,Naive,KMP,Rabin-Karp
+random,50000,8,66555,62435,0
+worst,50000,16,799760,100014,0
+frequent,50000,4,124994,50003,99996

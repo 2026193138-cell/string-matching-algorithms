@@ -1,0 +1,13 @@
+m,algorithm,peak_bytes
+10,Naive,152
+10,KMP,256
+10,Rabin-Karp,292
+100,Naive,152
+100,KMP,976
+100,Rabin-Karp,292
+1000,Naive,152
+1000,KMP,31980
+1000,Rabin-Karp,336
+10000,Naive,152
+10000,KMP,391980
+10000,Rabin-Karp,336

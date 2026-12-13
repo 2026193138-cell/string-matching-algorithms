@@ -1,0 +1,6 @@
+saved results/time_by_n.csv
+saved results/time_by_m.csv
+saved results/comparisons.csv
+saved results/memory.csv
+saved results/hash_mod.csv
+Python 3.12.3 (CPython), Linux x86_64
